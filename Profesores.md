@@ -1,0 +1,11 @@
+
+[Dr. Fernando Alfaro](https://scholar.google.com/citations?user=iZ-ygGYAAAAJ&hl=en&oi=ao)  
+[Dra. Mayarí Castillo](https://scholar.google.com/citations?user=zl7X9oAAAAAJ&hl=en&oi=ao)  
+[Dr. Gustavo Chiang](https://www.researchgate.net/profile/Gustavo-Chiang)  
+[Dr. Dylan Craven](https://www.dylancraven.com/)  
+[Dr. Cristóbal Galbán-Malagón](https://galbanlab.org/)  
+[Dra. Dinka Mandakovic Seyler](https://scholar.google.com/citations?user=PC3P6PYAAAAJ&hl=es)   
+[Dra. Maureen Murúa Ibarra](https://maureenmurua.wordpress.com/)   
+[Dr. Rodrigo Ramos Jiliberto](https://www.ramos-jiliberto.cl/)   
+[Dra. Daniela Rivera](https://scholar.google.com/citations?user=wnbtP9wAAAAJ&hl=en&oi=ao)  
+[Dr. Nicole Trefault](https://scholar.google.com/citations?user=0XwTAeAAAAAJ&hl=en&oi=ao)   
