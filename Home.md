@@ -1,7 +1,9 @@
 ## Administración  
 * Información general   - Universidad Mayor
-* [Ecología Integrativa](Información general   - DEIN Ecología Integrativa)   
+* [Información general   - DEIN Ecología Integrativa](EcologiaIntegrativa_general)  
 * [Profesores](Profesores)
+
+[Link Text](full-URL-of-wiki-page)
 
 ## Herramientas 
 * Programación   
