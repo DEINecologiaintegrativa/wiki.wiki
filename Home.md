@@ -1,6 +1,6 @@
 ## Administración  
-* Información general   
-* Malla curricular   
+* Información general   - Universidad Mayor
+* [Información general   - DEIN Ecología Integrativa](Ecología Integrativa)   
 * [Profesores](Profesores)
 
 ## Herramientas 
