@@ -1,4 +1,5 @@
 **L2: Interacciones ecológicas y dinámica de la biodiversidad en ecosistemas terrestres**  
+
 Esta línea de investigación se centra en el estudio de los patrones espaciales y temporales de
 la biodiversidad en ecosistemas terrestres y de los procesos ecológicos que sustentan la
 provisión de servicios ecosistémicos esenciales para el bienestar humano. Integrando
