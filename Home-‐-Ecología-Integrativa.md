@@ -1,7 +1,7 @@
 ## Administración  
 * Información general   
 * Malla curricular   
-* Profesores   
+* [Profesores](Profesores)
 
 ## Herramientas 
 * Programación   
