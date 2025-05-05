@@ -3,9 +3,9 @@
 * [Información general   - DEIN Ecología Integrativa](EcologiaIntegrativa_general)  
 
 ## Herramientas 
-* Programación   
-* Escritura científica    
-* Productividad
+* [Programación](Programación)   
+* [Escritura científica](Escritura_cientifica)    
+* [Productividad](Productividad)
 
 ## Oportunidades  
 * Congresos  
